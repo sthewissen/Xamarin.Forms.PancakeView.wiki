@@ -1,4 +1,76 @@
-## Release History
-* Monday, September 22, 2019 - [Xamarin.Forms.PancakeView 1.3.3](https://www.nuget.org/packages/Xamarin.Forms.PancakeView/1.3.3) | [Release Notes](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/v1.3.3)
-* Monday, September 16, 2019 - [Xamarin.Forms.PancakeView 1.2.1](https://www.nuget.org/packages/Xamarin.Forms.PancakeView/1.2.1) | [Release Notes](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/v1.2.1)
-* Friday, August 23, 2019 - [Xamarin.Forms.PancakeView 1.1.8](https://www.nuget.org/packages/Xamarin.Forms.PancakeView/1.1.8) | [Release Notes](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/v1.1.8)
+## Xamarin.Forms PancakeView 1.3.3
+_Released Monday, September 22, 2019_
+### What's New in this Release
+
+* [GH-51](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/51) Fixes CGPath AddLine spamming console on iOS
+* [GH-49](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/49) UWPancakeView
+* [GH-45](https://github.com/sthewissen/Xamarin.Forms.PancakeView/issues/45) FIX: The BindableProperty "BackgroundGradientStops" is readonly
+* [GH-42](https://github.com/sthewissen/Xamarin.Forms.PancakeView/issues/42) FIX: PancakeView with HasShadow & CornerRadius shows up incorrect
+
+### API Changes
+* The XAML for `BackgroundGradientStops` and `BorderGradientStops` has changed and now takes a `GradientStopCollection` which is a list of `GradientStop` object.
+
+```
+<yummy:PancakeView.BorderGradientStops>
+   <yummy:GradientStopCollection>
+      <yummy:GradientStop Color="#f3855b" Offset="0" />
+      <yummy:GradientStop Color="#fbcf93" Offset="0.2" />
+      <yummy:GradientStop Color="#fbe960" Offset="0.4" />
+      <yummy:GradientStop Color="#a0e67a" Offset="0.6" />
+      <yummy:GradientStop Color="#33c6ee" Offset="0.8" />
+      <yummy:GradientStop Color="#c652ba" Offset="1" />
+   </yummy:PancakeView.GradientStopCollection>
+</yummy:PancakeView.BorderGradientStops>
+```
+
+***
+
+## Xamarin.Forms PancakeView 1.2.1
+_Released Monday, September 16, 2019_
+### What's New in this Release
+
+* [GH-37](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/37) NuGet licence infomation
+* [GH-40](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/40) [Android] Handle object disposed exception
+* [GH-43](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/43) Improved the gradient list XAML
+
+### API Changes
+* The XAML for `BackgroundGradientStops` and `BorderGradientStops` has changed and now takes a simple list of GradientStop object.
+
+```
+<yummy:PancakeView.BorderGradientStops>
+    <yummy:GradientStop Color="#f3855b" Offset="0" />
+    <yummy:GradientStop Color="#fbcf93" Offset="0.2" />
+    <yummy:GradientStop Color="#fbe960" Offset="0.4" />
+    <yummy:GradientStop Color="#a0e67a" Offset="0.6" />
+    <yummy:GradientStop Color="#33c6ee" Offset="0.8" />
+    <yummy:GradientStop Color="#c652ba" Offset="1" />
+</yummy:PancakeView.BorderGradientStops>
+```
+
+### Thank you
+Thank you to the community for helping to make Xamarin.Forms.PancakeView even better!
+
+This release, we received amazing contributions from these individuals. Give them a big round of applause!
+
+| Author | Description | PR |
+| ------------- | ------------- | ------------- |
+| IeuanWalker | NuGet licence infomation | [GH-37](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/37)  |
+| adrianknight89 | [Android] Handle object disposed exception | [GH-40](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/40)  |
+
+***
+
+## Xamarin.Forms PancakeView 1.1.8
+_Released Friday, August 23, 2019_
+### What's New in this Release
+
+* [GH-32](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/32) Added support for polygonal shapes
+* [GH-33](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/33) Fixed some property changed implementations
+
+### Thank you
+Thank you to the community for helping to make Xamarin.Forms.PancakeView even better!
+
+This release, we received amazing contributions from these individuals. Give them a big round of applause!
+
+| Author | Description | PR |
+| ------------- | ------------- | ------------- |
+| Shanmukha Ranganath  | Support for polygonal shapes  | [GH-32](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/32)  |
