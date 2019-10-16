@@ -47,7 +47,7 @@ _Released Monday, September 16, 2019_
 </yummy:PancakeView.BorderGradientStops>
 ```
 
-### Thank you
+### Thank you 🎉
 Thank you to the community for helping to make Xamarin.Forms.PancakeView even better! This release, we received amazing contributions from these individuals. Give them a big round of applause! 👏
 
 | Author | Description | PR |
@@ -64,7 +64,7 @@ _Released Friday, August 23, 2019_
 * [GH-32](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/32) Added support for polygonal shapes
 * [GH-33](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/33) Fixed some property changed implementations
 
-### Thank you
+### Thank you 🎉
 Thank you to the community for helping to make Xamarin.Forms.PancakeView even better! This release, we received amazing contributions from these individuals. Give them a big round of applause! 👏
 
 | Author | Description | PR |
