@@ -1,3 +1,28 @@
+## Xamarin.Forms PancakeView 1.3.5
+_Released Monday, November 6, 2019_
+### What's New in this Release
+
+* [GH-61](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/61) Fixes Android Border leaking
+* [GH-62](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/62) Fix addition of duplicate items in iOS
+
+### Thank you 🎉
+Thank you to the community for helping to make Xamarin.Forms.PancakeView even better! This release, we received amazing contributions from these individuals. Give them a big round of applause! 👏
+
+| Author | Description | PR |
+| ------------- | ------------- | ------------- |
+| Shanmukha Ranganath | Fixes Android Border leaking | [GH-61](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/61)  |
+| cryophobia | Fix addition of duplicate items in iOS | [GH-62](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/62)  |
+
+***
+
+## Xamarin.Forms PancakeView 1.3.4
+_Released Monday, October 18, 2019_
+### What's New in this Release
+
+* [GH-57](https://github.com/sthewissen/Xamarin.Forms.PancakeView/issues/57) FIX: PancakeView CornerRadius & HasShadow or Elevation
+
+***
+
 ## Xamarin.Forms PancakeView 1.3.3
 _Released Monday, September 22, 2019_
 ### What's New in this Release
