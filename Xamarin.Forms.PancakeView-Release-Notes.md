@@ -2,7 +2,8 @@
 _Released Monday, November 11, 2019_
 ### What's New in this Release
 
-* [GH-65](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/65) Reverts [GH-61](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/61) and fixes checking for Android API levels when using Elevation.
+* [GH-65](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/65) Reverts [GH-61](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/61)
+* [GH-66](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/66) FIX: Fixes checking for Android API levels when using Elevation.
 
 ***
 
