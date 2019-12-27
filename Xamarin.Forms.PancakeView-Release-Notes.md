@@ -1,5 +1,5 @@
-## Xamarin.Forms PancakeView 1.3.6
-_Released Friday, November 27, 2019_
+## Xamarin.Forms PancakeView 1.3.7
+_Released Friday, December 27, 2019_
 ### What's New in this Release
 
 * Reverted [GH-62](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/62)
