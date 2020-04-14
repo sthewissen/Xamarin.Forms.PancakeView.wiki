@@ -2,7 +2,7 @@
 _Release date unknown_
 ### What Will Be New in this Release
 
-* Addition of BorderDashPattern (https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/87)
+* Addition of BorderDashPattern | [GH-87](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/87)
 
 ***
 
@@ -10,8 +10,8 @@ _Release date unknown_
 _Released Tuesday, April 14, 2020_
 ### What's New in this Release
 
-* Basic shadow support for UWP (https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/73)
-* Basic WPF support (https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/82)
+* Basic shadow support for UWP | [GH-73](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/73)
+* Basic WPF support | [GH-82](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/82)
 
 ### Thank you 🎉
 Thank you to the community for helping to make Xamarin.Forms.PancakeView even better! This release, we received amazing contributions from these individuals. Give them a big round of applause! 👏
