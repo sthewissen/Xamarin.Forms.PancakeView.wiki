@@ -1,3 +1,9 @@
+## Xamarin.Forms PancakeView vNext
+_Release date unknown_
+### What Will Be New in this Release
+
+* Addition of BorderDashPattern (https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/87)
+
 ## Xamarin.Forms PancakeView 1.4.1
 _Released Tuesday, April 14, 2020_
 ### What's New in this Release
