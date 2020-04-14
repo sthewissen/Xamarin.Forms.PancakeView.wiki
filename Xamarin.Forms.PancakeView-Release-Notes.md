@@ -1,3 +1,20 @@
+## Xamarin.Forms PancakeView 1.4.0
+_Released Tuesday, April 14, 2020_
+### What's New in this Release
+
+* Basic shadow support for UWP (https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/73)
+* Basic WPF support (https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/82)
+
+### Thank you 🎉
+Thank you to the community for helping to make Xamarin.Forms.PancakeView even better! This release, we received amazing contributions from these individuals. Give them a big round of applause! 👏
+
+| Author | Description | PR |
+| ------------- | ------------- | ------------- |
+| yurkinh | PancakeView implementation for WPF | [GH-73](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/73)  |
+| jhonatanfernando | Adding Shadow effect on UWP | [GH-82](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/82)  |
+
+***
+
 ## Xamarin.Forms PancakeView 1.3.7
 _Released Friday, December 27, 2019_
 ### What's New in this Release
