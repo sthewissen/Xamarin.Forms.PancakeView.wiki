@@ -1,4 +1,4 @@
-## Xamarin.Forms PancakeView 1.4.0
+## Xamarin.Forms PancakeView 1.4.1
 _Released Tuesday, April 14, 2020_
 ### What's New in this Release
 
