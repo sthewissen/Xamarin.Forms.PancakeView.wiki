@@ -4,6 +4,15 @@ _Release date unknown_
 
 * Addition of BorderDashPattern | [GH-87](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/87)
 
+### API Changes
+* Deprecating `BackgroundGradientStartColor` - Use `BackgroundGradientStops` instead.
+* Deprecating `BackgroundGradientEndColor` - Use `BackgroundGradientStops` instead.
+* Deprecating `BorderGradientStartColor` - Use `BorderGradientStops` instead.
+* Deprecating `BorderGradientEndColor` - Use `BorderGradientStops` instead.
+* Deprecating `BorderIsDashed` - Use `BorderDashPattern` instead.
+* Deprecating `HasShadow` - Use `Shadow` instead.
+* Deprecating `Elevation` - Use `Shadow` instead.
+
 ***
 
 ## Xamarin.Forms PancakeView 1.4.1
