@@ -15,7 +15,7 @@ To get started with using rounded corners we need to set the `CornerRadius` prop
 
 | Property | What it does | Default |
 | ------ | ------ | ------ |
-| `CornerRadius` | The radius of each corner clockwise, starting with top left. | 0,0,0,0 |
+| `CornerRadius` | The radius of each corner, clockwise, starting with top left. | 0,0,0,0 |
 
 ## Platform support
 
