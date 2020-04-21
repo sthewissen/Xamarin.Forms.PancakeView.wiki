@@ -1,5 +1,14 @@
-Welcome to the **PancakeView**🥞 wiki! Your one-stop shop to find out everything there is to know about this thing. Important questions like: "Why was it named that way?", or "How do I use this specific feature of it?" will all be answered in here. If your question is not answered don't hesitate to create an issue.
+Welcome to the **PancakeView**🥞 wiki! Your one-stop shop to find out everything there is to know about this thing. This wiki aims to answer important topics like: 
+- What is it?
+- Why was it named that way?
+- How do I install it/set it up?
+- How do I use this specific feature of it?
+
+If your question is **not** answered don't hesitate to create an issue. Let's answer that first question immediately, shall we? PancakeView is an extended ContentView for Xamarin.Forms with support for rounded corners, borders, shadows, gradients and more! Now, with the official introduction out of the way, let's set you on a path of exploration through this wiki!
+
+## Index
 
 - [Release Notes](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Release-Notes)
+- [Setup: How to use it](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Setup)
 - **Features**
   - [Shadows](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Shadows)
