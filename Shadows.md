@@ -42,4 +42,4 @@ Alternatively, you can use the markup extension syntax for the `Shadow` property
 | `Offset` | ✅ | ❌ | ✅ | ❌ |
 | `Opacity` | ✅ | ❌ | ✅ | ❌ |
 
-<sup>*</sup> Support for this should be possible, but it currently has not been verified/implemented completely.
+_<sup>*</sup> Support for this should be possible, but it currently has not been verified/implemented completely._
