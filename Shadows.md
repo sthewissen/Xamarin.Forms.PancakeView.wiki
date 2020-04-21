@@ -38,6 +38,8 @@ Alternatively, you can use the markup extension syntax for the `Shadow` property
 | Property | iOS | Android | UWP | WPF |
 | ------ | ------ | ------ | ------ | ------ |
 | `BlurRadius` | ✅ | ✅ | ✅ | ❌ |
-| `Color` | ✅ | ✅ API 28+ | ✅ | ❌ |
+| `Color` | ✅ | ❌ <sup>*</sup> | ✅ | ❌ |
 | `Offset` | ✅ | ❌ | ✅ | ❌ |
 | `Opacity` | ✅ | ❌ | ✅ | ❌ |
+
+<sup>*</sup> Support for this should be possible, but it currently has not been verified/implemented completely.
