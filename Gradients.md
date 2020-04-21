@@ -1,4 +1,4 @@
-Gradients. The holy grail of visual elements.
+Gradients. The holy grail of visual elements. You'd be hard-pressed to find an app that doesn't have one. It's one of those things that just instantly awesomifies your app! 🦄 PancakeView gives you a lot of options to craft a gradient to your liking.
 
 ## How to use
 To get started with using gradients we need to set the `BackgroundGradientStops` property on our PancakeView.
