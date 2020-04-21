@@ -1,1 +1,40 @@
--
+Gradients. The holy grail of visual elements.
+
+## How to use
+To get started with using gradients we need to set the `BackgroundGradientStops` property on our PancakeView.
+
+### Using plain XAML
+
+```
+<yummy:PancakeView BackgroundGradientAngle="45">
+   <yummy:PancakeView.BackgroundGradientStops>
+      <yummy:GradientStopCollection>
+         <yummy:GradientStop Color="#FF0000" Offset="0" />
+         <yummy:GradientStop Color="#00FF00" Offset="0.5" />
+         <yummy:GradientStop Color="#0000FF" Offset="1" />
+      </yummy:GradientStopCollection>
+   </yummy:PancakeView.BackgroundGradientStops>
+   <Label Text="There are no mistakes, only happy accidents." />
+</yummy:PancakeView>
+```
+
+## Property reference PancakeView
+
+| Property | What it does | Default |
+| ------ | ------ | ------ |
+| `BackgroundGradientAngle` | The rotation of the gradient. | 0 |
+| `BackgroundGradientStops` | The stops within the gradient. | None |
+
+## Property reference GradientStop
+
+| Property | What it does | Default |
+| ------ | ------ | ------ |
+| `Color` | The Color of this part of the gradient. | 0 |
+| `Offset` | The Offset of this color within the gradient. | None |
+
+## Platform support
+
+| Property | iOS | Android | UWP | WPF |
+| ------ | ------ | ------ | ------ | ------ |
+| `BackgroundGradientAngle` | ✅ | ✅ | ✅ | ✅ |
+| `BackgroundGradientStops` | ✅ | ✅ | ✅ | ✅ |
