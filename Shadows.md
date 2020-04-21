@@ -26,12 +26,12 @@ Alternatively, you can use the markup extension syntax for the `Shadow` property
 
 ## Property reference
 
-| Property | What it does | Default | Extra info |
-| ------ | ------ | ------ | ------ |
-| `BlurRadius` | The radius of the blur used to generate the shadow. | 10 | |
-| `Color` | The color of the shadow. | #000000 / Color.Black | |
-| `Offset` | Offset of the shadow relative to its center. | X:0, Y:0 |  |
-| `Opacity` | The opacity of the shadow. | 0.4 | |
+| Property | What it does | Default |
+| ------ | ------ | ------ |
+| `BlurRadius` | The radius of the blur used to generate the shadow. | 10 |
+| `Color` | The color of the shadow. | #000000 / Color.Black |
+| `Offset` | Offset of the shadow relative to its center. | X:0, Y:0 | 
+| `Opacity` | The opacity of the shadow. | 0.4 |
 
 ## Platform support
 
