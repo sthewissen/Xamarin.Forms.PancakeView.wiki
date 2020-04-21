@@ -2,6 +2,12 @@
 _Release date unknown_
 ### What Will Be New in this Release
 
+***
+
+## Xamarin.Forms PancakeView 1.4.2
+_Released Tuesday, April 21, 2020_
+### What's New in this Release
+
 * Addition of BorderDashPattern | [GH-87](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/87)
 * Addition of Shadow | [GH-90](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/90)
 
