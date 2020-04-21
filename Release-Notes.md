@@ -3,6 +3,7 @@ _Release date unknown_
 ### What Will Be New in this Release
 
 * Addition of BorderDashPattern | [GH-87](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/87)
+* Addition of Shadow | [GH-90](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/90)
 
 ### API Changes
 * Deprecating `BackgroundGradientStartColor` - Use `BackgroundGradientStops` instead.
