@@ -1,6 +1,7 @@
 ## Xamarin.Forms PancakeView vNext
 _Release date unknown_
 ### What Will Be New in this Release
+* Made `GradientStop` properties bindable.
 
 ***
 
