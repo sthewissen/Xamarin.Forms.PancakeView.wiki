@@ -20,7 +20,7 @@ To get started with using shapes we need to set the `Sides` property to an insta
 
 ## Platform support
 
-| Property | iOS | Android | UWP | WPF |
-| ------ | ------ | ------ | ------ | ------ |
-| `OffsetAngle` | ✅ | ✅ | ❌ | ❌ |
-| `Sides` | ✅ | ✅ | ❌ | ❌ |
+| Property | iOS | Android | UWP | WPF | macOS |
+| ------ | ------ | ------ | ------ | ------ | ------ |
+| `OffsetAngle` | ✅ | ✅ | ❌ | ❌ | ✅ |
+| `Sides` | ✅ | ✅ | ❌ | ❌ | ✅ |
