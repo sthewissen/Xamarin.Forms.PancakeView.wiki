@@ -19,7 +19,7 @@ To get started with using shadows we need to set the `Shadow` property to an ins
 Alternatively, you can use the markup extension syntax for the `Shadow` property as well.
 
 ```
-<yummy:PancakeView Shadow="{yummy:Shadow Color=#FF0000, Offset='10,10'}">
+<yummy:PancakeView Shadow="{yummy:ShadowMarkup Color=#FF0000, Offset='10,10'}">
     <Label Text="This is just a happy little label." />
 </yummy:PancakeView>
 ```
