@@ -2,6 +2,9 @@
 _Release date unknown_
 ### What Will Be New in this Release
 * Made `GradientStop` properties bindable.
+* Introduced `Border` object to configure borders.
+* Added `Border` markup extension.
+* Added/fixed `DrawingStyle` enumeration.
 * macOS support.
 
 ***
