@@ -7,6 +7,14 @@ _Release date unknown_
 * Added/fixed `DrawingStyle` enumeration.
 * macOS support.
 
+### API Changes
+* Deprecating `BorderThickness` - Use `Border` instead.
+* Deprecating `BorderDashPattern` - Use `Border` instead.
+* Deprecating `BorderGradientStops` - Use `Border` instead.
+* Deprecating `BorderColor` - Use `Border` instead.
+* Deprecating `BorderDrawingStyle` - Use `Border` instead.
+* Deprecating `BorderGradientAngle` - Use `Border` instead.
+
 ***
 
 ## Xamarin.Forms PancakeView 1.4.2
