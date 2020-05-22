@@ -46,9 +46,9 @@ Alternatively, you can use the markup extension syntax for the `Border` property
 
 | Property | iOS | Android | UWP | WPF | macOS
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| `Color` | ✅ | ✅ | ✅ | | |
-| `DashPattern` | ✅ | ✅ |  |  | |
-| `DrawingStyle` | ✅ | ✅ | | | |
+| `Color` | ✅ | ✅ | ✅ | | ✅ |
+| `DashPattern` | ✅ | ✅ |  |  | ✅ |
+| `DrawingStyle` | ✅ | ✅ | | | ✅ |
 | `GradientAngle` | ✅ | ✅ |  |  | ✅ |
 | `GradientStops` | ✅ | ✅ |  |  |  ✅|
 | `Thickness` | ✅ | ✅ |  |  |  ✅|
