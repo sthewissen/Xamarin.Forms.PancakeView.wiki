@@ -15,6 +15,13 @@ _Release date unknown_
 * Deprecating `BorderDrawingStyle` - Use `Border` instead.
 * Deprecating `BorderGradientAngle` - Use `Border` instead.
 
+### Thank you 🎉
+Thank you to the community for helping to make Xamarin.Forms.PancakeView even better! This release, we received amazing contributions from these individuals. Give them a big round of applause! 👏
+
+| Author | Description | PR |
+| ------------- | ------------- | ------------- |
+| winnicki | Doing a lot of awesome border related work | [GH-85](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/85)  |
+
 ***
 
 ## Xamarin.Forms PancakeView 1.4.2
