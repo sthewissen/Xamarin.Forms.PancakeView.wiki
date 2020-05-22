@@ -48,7 +48,7 @@ Alternatively, you can use the markup extension syntax for the `Border` property
 | ------ | ------ | ------ | ------ | ------ | ------ |
 | `Color` | ✅ | ✅ | ✅ | | ✅ |
 | `DashPattern` | ✅ | ✅ |  |  | ✅ |
-| `DrawingStyle` | ✅ | ✅ | | | ✅ |
+| `DrawingStyle` | ✅ | | | | ✅ |
 | `GradientAngle` | ✅ | ✅ |  |  | ✅ |
 | `GradientStops` | ✅ | ✅ |  |  |  ✅|
 | `Thickness` | ✅ | ✅ |  |  |  ✅|
