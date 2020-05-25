@@ -6,6 +6,7 @@ _Release date unknown_
 * Added `Border` markup extension.
 * Added/fixed `DrawingStyle` enumeration.
 * macOS support.
+* Enabled [SourceLink](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/internals/sourcelink).
 
 ### API Changes
 * Deprecating `BorderThickness` - Use `Border` instead.
