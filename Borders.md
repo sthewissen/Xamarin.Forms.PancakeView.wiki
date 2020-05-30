@@ -49,6 +49,6 @@ Alternatively, you can use the markup extension syntax for the `Border` property
 | `Color` | ✅ | ✅ | ✅ | | ✅ |
 | `DashPattern` | ✅ | ✅ |  |  | ✅ |
 | `DrawingStyle` | ✅ | | | | ✅ |
-| `GradientAngle` | ✅ | ✅ |  |  | ✅ |
-| `GradientStops` | ✅ | ✅ |  |  |  ✅|
-| `Thickness` | ✅ | ✅ |  |  |  ✅|
+| `GradientAngle` | ✅ | ✅ | ✅|  | ✅ |
+| `GradientStops` | ✅ | ✅ | ✅|  |  ✅|
+| `Thickness` | ✅ | ✅ | ✅|  |  ✅|
