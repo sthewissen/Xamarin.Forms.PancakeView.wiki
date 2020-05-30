@@ -34,7 +34,7 @@ Alternatively, you can use the markup extension syntax for the `Border` property
 | `GradientAngle` | The rotation of the gradient. | 0 |
 | `GradientStops` | The stops within the gradient. | None |
 | `Thickness` | The thickness of the border (can be set for each edge). | 0, 0, 0, 0 |
-** For more information on using gradients, check out the [gradients documentation](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Gradients)
+_For more information on using gradients, check out the [gradients documentation](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Gradients)_
 
 ## Property reference GradientStop
 
@@ -42,7 +42,7 @@ Alternatively, you can use the markup extension syntax for the `Border` property
 | ------ | ------ | ------ |
 | `Color` | The Color of this part of the gradient. | 0 |
 | `Offset` | The Offset of this color within the gradient. | None |
-** For more information on using gradients, check out the [gradients documentation](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Gradients)
+_For more information on using gradients, check out the [gradients documentation](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Gradients)_
 
 ## Platform support
 
