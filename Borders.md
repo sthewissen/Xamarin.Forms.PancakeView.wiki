@@ -42,7 +42,7 @@ _For more information on using gradients, check out the [gradients documentation
 
 | Property | What it does | Default |
 | ------ | ------ | ------ |
-| `Color` | The Color of this part of the gradient. | 0 |
+| `Color` | The Color of this part of the gradient. | Color.Default |
 | `Offset` | The Offset of this color within the gradient. | None |
 
 _For more information on using gradients, check out the [gradients documentation](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Gradients)_
