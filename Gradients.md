@@ -6,7 +6,7 @@ To get started with using gradients we need to set the `BackgroundGradientStops`
 ### Using plain XAML
 
 ```
-<yummy:PancakeView BackgroundGradientAngle="45">
+<yummy:PancakeView BackgroundGradientStartPoint="0,0" BackgroundGradientStartPoint="1,0">
    <yummy:PancakeView.BackgroundGradientStops>
       <yummy:GradientStopCollection>
          <yummy:GradientStop Color="#FF0000" Offset="0" />
@@ -22,7 +22,8 @@ To get started with using gradients we need to set the `BackgroundGradientStops`
 
 | Property | What it does | Default |
 | ------ | ------ | ------ |
-| `BackgroundGradientAngle` | The rotation of the gradient. | 0 |
+| `BackgroundGradientEndPoint` | Defines the relative endpoint of the gradient. Both values are a value between 0 and 1, indicating the relative position inside the view.  | 1,0 |
+| `BackgroundGradientStartPoint` | Defines the relative start point of the gradient. Both values are a value between 0 and 1, indicating the relative position inside the view. | 0,0 |
 | `BackgroundGradientStops` | The stops within the gradient. | None |
 
 ## Property reference GradientStop
@@ -36,5 +37,6 @@ To get started with using gradients we need to set the `BackgroundGradientStops`
 
 | Property | iOS | Android | UWP | WPF | macOS |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| `BackgroundGradientAngle` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `BackgroundGradientStartPoint` | ✅ | ✅ | ✅ |  | ✅ |
+| `BackgroundGradientEndPoint` | ✅ | ✅ | ✅ |  | ✅ |
 | `BackgroundGradientStops` | ✅ | ✅ | ✅ | ✅ | ✅ |
