@@ -8,6 +8,7 @@ _Release date unknown_
 * macOS support.
 * Enabled [SourceLink](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/internals/sourcelink).
 * Revamped Android renderer.
+* Added `GradientStartPoint` and `GradientEndPoint` to allow for more gradient options.
 
 ### API Changes
 * Deprecating `BackgroundGradientAngle` - Use `BackgroundGradientStartPoint` and `BackgroundGradientEndPoint` instead.
