@@ -25,6 +25,7 @@ Thank you to the community for helping to make Xamarin.Forms.PancakeView even be
 | Author | Description | PR |
 | ------------- | ------------- | ------------- |
 | winnicki | Doing a lot of awesome border related work | [GH-85](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/85)  |
+| craigwi | UWP: changing the Content after creation result in a crash | [GH-104](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/104)  |
 
 ***
 
