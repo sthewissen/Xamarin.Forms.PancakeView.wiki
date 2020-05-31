@@ -31,7 +31,8 @@ Alternatively, you can use the markup extension syntax for the `Border` property
 | `Color` | The color of the border. | Color.Default |
 | `DashPattern` | Indicates whether or not the border has a dash pattern. | None | 
 | `DrawingStyle` | The drawing style of the border (Inside, Outside, Centered). | Inside |
-| `GradientAngle` | The rotation of the gradient. | 0 |
+| `GradientEndPoint` | Defines the relative endpoint of the gradient. Both values are a value between 0 and 1, indicating the relative position inside the view.  | 1,0 |
+| `GradientStartPoint` | Defines the relative start point of the gradient. Both values are a value between 0 and 1, indicating the relative position inside the view. | 0,0 |
 | `GradientStops` | The stops within the gradient. | None |
 | `Thickness` | The thickness of the border (can be set for each edge). | 0, 0, 0, 0 |
 
@@ -53,6 +54,7 @@ _For more information on using gradients, check out the [gradients documentation
 | `Color` | ✅ | ✅ | ✅ | | ✅ |
 | `DashPattern` | ✅ | ✅ |  |  | ✅ |
 | `DrawingStyle` | ✅ | | | | ✅ |
-| `GradientAngle` | ✅ | ✅ | ✅|  | ✅ |
+| `GradientEndPoint` | ✅ | ✅ | ✅ |  | ✅ |
+| `GradientStartPoint` | ✅ | ✅ | ✅ |  | ✅ |
 | `GradientStops` | ✅ | ✅ | ✅|  |  ✅|
 | `Thickness` | ✅ | ✅ | ✅|  |  ✅|
