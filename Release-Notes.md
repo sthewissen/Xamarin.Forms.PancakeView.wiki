@@ -10,12 +10,13 @@ _Release date unknown_
 * Revamped Android renderer.
 
 ### API Changes
+* Deprecating `BackgroundGradientAngle` - Use `BackgroundGradientStartPoint` and `BackgroundGradientEndPoint` instead.
 * Deprecating `BorderThickness` - Use `Border` instead.
 * Deprecating `BorderDashPattern` - Use `Border` instead.
 * Deprecating `BorderGradientStops` - Use `Border` instead.
 * Deprecating `BorderColor` - Use `Border` instead.
 * Deprecating `BorderDrawingStyle` - Use `Border` instead.
-* Deprecating `BorderGradientAngle` - Use `Border` instead.
+* Deprecating `BorderGradientAngle` - Use `Border.GradientStartPoint` and `Border.GradientEndPoint` instead.
 
 ### Thank you 🎉
 Thank you to the community for helping to make Xamarin.Forms.PancakeView even better! This release, we received amazing contributions from these individuals. Give them a big round of applause! 👏
