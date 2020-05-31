@@ -32,6 +32,9 @@ You need to call `PancakeViewRenderer.Init()` in `MainWindow`
 ```
  InitializeComponent();
  Forms.Init();
+
+ // Init pancakes
  PancakeViewRenderer.Init();
+
  LoadApplication(new PancakeViewSample.App());
 ```
