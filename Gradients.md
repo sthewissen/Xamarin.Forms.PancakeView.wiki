@@ -30,7 +30,7 @@ To get started with using gradients we need to set the `BackgroundGradientStops`
 
 | Property | What it does | Default |
 | ------ | ------ | ------ |
-| `Color` | The Color of this part of the gradient. | 0 |
+| `Color` | The Color of this part of the gradient. | Color.Default |
 | `Offset` | The Offset of this color within the gradient. | None |
 
 ## Platform support
