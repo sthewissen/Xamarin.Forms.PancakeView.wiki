@@ -34,7 +34,7 @@ Alternatively, you can use the markup extension syntax for the `Border` property
 | `GradientEndPoint` | Defines the relative endpoint of the gradient. Both values are a value between 0 and 1, indicating the relative position inside the view.  | 1,0 |
 | `GradientStartPoint` | Defines the relative start point of the gradient. Both values are a value between 0 and 1, indicating the relative position inside the view. | 0,0 |
 | `GradientStops` | The stops within the gradient. | None |
-| `Thickness` | The thickness of the border (can be set for each edge). | 0, 0, 0, 0 |
+| `Thickness` | The thickness of the border. | 0 |
 
 _For more information on using gradients, check out the [gradients documentation](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Gradients)_
 
