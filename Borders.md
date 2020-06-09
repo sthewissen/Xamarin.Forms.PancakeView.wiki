@@ -53,7 +53,7 @@ _For more information on using gradients, check out the [gradients documentation
 | ------ | ------ | ------ | ------ | ------ | ------ |
 | `Color` | ✅ | ✅ | ✅ | | ✅ |
 | `DashPattern` | ✅ | ✅ | ❌ | ❌ | ✅ |
-| `DrawingStyle` | ✅ | | | | ✅ |
+| `DrawingStyle` | ✅ | ❌ | | | ✅ |
 | `GradientEndPoint` | ✅ | ✅ | ✅ |  | ✅ |
 | `GradientStartPoint` | ✅ | ✅ | ✅ |  | ✅ |
 | `GradientStops` | ✅ | ✅ | ✅|  |  ✅|
