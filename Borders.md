@@ -51,10 +51,10 @@ _For more information on using gradients, check out the [gradients documentation
 
 | Property | iOS | Android | UWP | WPF | macOS
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| `Color` | ✅ | ✅ | ✅ | | ✅ | ✅ 
+| `Color` | ✅ | ✅ | ✅ | ❌ | ❌  | ✅ 
 | `DashPattern` | ✅ | ✅ | ❌ | ❌ | ✅ |
 | `DrawingStyle` | ✅ | ❌ | ❌ | ❌ | ✅ |
-| `GradientEndPoint` | ✅ | ✅ | ✅ |  | ✅ |
-| `GradientStartPoint` | ✅ | ✅ | ✅ |  | ✅ |
-| `GradientStops` | ✅ | ✅ | ✅|  |  ✅|
-| `Thickness` | ✅ | ✅ | ✅ | ✅ |  ✅|
+| `GradientEndPoint` | ✅ | ✅ | ✅ | ❌  | ✅ |
+| `GradientStartPoint` | ✅ | ✅ | ✅ | ❌  | ✅ |
+| `GradientStops` | ✅ | ✅ | ✅| ❌  |  ✅|
+| `Thickness` | ✅ | ✅ | ✅ | ❌ |  ✅|
