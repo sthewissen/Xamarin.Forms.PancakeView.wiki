@@ -1,5 +1,5 @@
-## Xamarin.Forms PancakeView vNext
-_Release date unknown_
+## Xamarin.Forms PancakeView v2.0.0.691
+_Released Friday, July 10, 2020_
 ### What Will Be New in this Release
 * Made `GradientStop` properties bindable.
 * Introduced `Border` object to configure borders.
