@@ -4,6 +4,8 @@ _Release date unknown_
 * Made `GradientStop` properties bindable.
 * Introduced `Border` object to configure borders.
 * Added `Border` markup extension.
+* Introduced `Shadow` object to configure borders.
+* Added `Shadow` markup extension.
 * Added/fixed `DrawingStyle` enumeration for iOS/macOS.
 * macOS support.
 * Enabled [SourceLink](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/internals/sourcelink).
