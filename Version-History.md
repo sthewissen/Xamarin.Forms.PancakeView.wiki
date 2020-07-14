@@ -1,21 +1,3 @@
-## Xamarin.Forms PancakeView 1.4.2
-_Released Tuesday, April 21, 2020_
-### What's New in this Release
-
-* Addition of BorderDashPattern | [GH-87](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/87)
-* Addition of Shadow | [GH-90](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/90)
-
-### API Changes
-* Deprecating `BackgroundGradientStartColor` - Use `BackgroundGradientStops` instead.
-* Deprecating `BackgroundGradientEndColor` - Use `BackgroundGradientStops` instead.
-* Deprecating `BorderGradientStartColor` - Use `BorderGradientStops` instead.
-* Deprecating `BorderGradientEndColor` - Use `BorderGradientStops` instead.
-* Deprecating `BorderIsDashed` - Use `BorderDashPattern` instead.
-* Deprecating `HasShadow` - Use `Shadow` instead.
-* Deprecating `Elevation` - Use `Shadow` instead.
-
-***
-
 ## Xamarin.Forms PancakeView 1.4.1
 _Released Tuesday, April 14, 2020_
 ### What's New in this Release
