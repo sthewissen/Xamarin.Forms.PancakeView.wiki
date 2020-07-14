@@ -1,6 +1,21 @@
+## Xamarin.Forms PancakeView 2.0.1.698
+_Released Tuesday, July 14, 2020_
+### What's New in this Release
+* Made `Color` properties on markup extensions bindable.
+* Some small housekeeping fixes.
+
+### Thank you 🎉
+Thank you to the community for helping to make Xamarin.Forms.PancakeView even better! This release, we received amazing contributions from these individuals. Give them a big round of applause! 👏
+
+| Author | Description | PR |
+| ------------- | ------------- | ------------- |
+| dhindrik | Made Color bindable in MarkupExtensions | [GH-110](https://github.com/sthewissen/Xamarin.Forms.PancakeView/pull/110)  |
+
+***
+
 ## Xamarin.Forms PancakeView v2.0.0.691
 _Released Friday, July 10, 2020_
-### What Will Be New in this Release
+### What's New in this Release
 * Made `GradientStop` properties bindable.
 * Introduced `Border` object to configure borders.
 * Added `Border` markup extension.
