@@ -1,4 +1,8 @@
-** ⚠️⚠️⚠️ Version history after 1.4.1 is being kept in the [releases overview](https://github.com/sthewissen/Xamarin.Forms.PancakeView/releases) ⚠️⚠️⚠️ **
+⚠️⚠️⚠️
+**Version history after 1.4.1 is being kept in the [releases overview](https://github.com/sthewissen/Xamarin.Forms.PancakeView/releases)**
+⚠️⚠️⚠️
+
+***
 
 ## Xamarin.Forms PancakeView 1.4.1
 _Released Tuesday, April 14, 2020_
