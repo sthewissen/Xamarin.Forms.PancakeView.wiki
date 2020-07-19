@@ -8,7 +8,7 @@ If your question is **not** answered don't hesitate to create an issue. Let's an
 
 ## Index
 
-- [Release Notes](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Release-Notes)
+- [Version History](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Version-History)
 - [Setup: How to use it](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Setup)
 - **Features**
   - [Borders](https://github.com/sthewissen/Xamarin.Forms.PancakeView/wiki/Borders)
