@@ -35,8 +35,8 @@ To get started with using gradients we need to set the `BackgroundGradientStops`
 
 ## Platform support
 
-| Property | iOS | Android | UWP | WPF | macOS |
-| ------ | ------ | ------ | ------ | ------ | ------ |
-| `BackgroundGradientEndPoint` | ✅ | ✅ | ✅ | ❌ | ✅ |
-| `BackgroundGradientStartPoint` | ✅ | ✅ | ✅ | ❌ | ✅ |
-| `BackgroundGradientStops` | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Property | iOS | Android | UWP | WPF | macOS | Tizen |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| `BackgroundGradientEndPoint` | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| `BackgroundGradientStartPoint` | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| `BackgroundGradientStops` | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
