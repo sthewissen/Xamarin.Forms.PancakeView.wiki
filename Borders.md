@@ -49,12 +49,12 @@ _For more information on using gradients, check out the [gradients documentation
 
 ## Platform support
 
-| Property | iOS | Android | UWP | WPF | macOS
-| ------ | ------ | ------ | ------ | ------ | ------ |
-| `Color` | ✅ | ✅ | ✅ | ❌ | ❌  | ✅ 
-| `DashPattern` | ✅ | ✅ | ❌ | ❌ | ✅ |
-| `DrawingStyle` | ✅ | ❌ | ❌ | ❌ | ✅ |
-| `GradientEndPoint` | ✅ | ✅ | ✅ | ❌  | ✅ |
-| `GradientStartPoint` | ✅ | ✅ | ✅ | ❌  | ✅ |
-| `GradientStops` | ✅ | ✅ | ✅| ❌  |  ✅|
-| `Thickness` | ✅ | ✅ | ✅ | ❌ |  ✅|
+| Property | iOS | Android | UWP | WPF | macOS | Tizen |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| `Color` | ✅ | ✅ | ✅ | ❌ | ✅  | ✅ |
+| `DashPattern` | ✅ | ✅ | ❌ | ❌ | ✅ |✅ |
+| `DrawingStyle` | ✅ | ❌ | ❌ | ❌ | ✅ |❌ |
+| `GradientEndPoint` | ✅ | ✅ | ✅ | ❌  | ✅ |✅ |
+| `GradientStartPoint` | ✅ | ✅ | ✅ | ❌  | ✅ |✅ |
+| `GradientStops` | ✅ | ✅ | ✅| ❌  |  ✅|✅ |
+| `Thickness` | ✅ | ✅ | ✅ | ❌ |  ✅|✅ |
