@@ -19,6 +19,6 @@ To get started with using rounded corners we need to set the `CornerRadius` prop
 
 ## Platform support
 
-| Property | iOS | Android | UWP | WPF | macOS |
-| ------ | ------ | ------ | ------ | ------ | ------ |
-| `CornerRadius` | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Property | iOS | Android | UWP | WPF | macOS | Tizen |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| `CornerRadius` | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
