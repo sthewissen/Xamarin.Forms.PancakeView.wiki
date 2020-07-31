@@ -35,9 +35,9 @@ Alternatively, you can use the markup extension syntax for the `Shadow` property
 
 ## Platform support
 
-| Property | iOS | Android | UWP | WPF | macOS |
-| ------ | ------ | ------ | ------ | ------ | ------ |
-| `BlurRadius` | ✅ | ✅ | ✅ | ❌ | ✅ |
-| `Color` | ✅ | ❌ | ✅ | ❌ | ✅ |
-| `Offset` | ✅ | ❌ | ✅ | ❌ | ✅ |
-| `Opacity` | ✅ | ❌ | ✅ | ❌ | ✅ |
+| Property | iOS | Android | UWP | WPF | macOS | Tizen |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| `BlurRadius` | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| `Color` | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
+| `Offset` | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
+| `Opacity` | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
