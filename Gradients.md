@@ -6,7 +6,7 @@ To get started with using gradients we need to set the `BackgroundGradientStops`
 ### Using plain XAML
 
 ```
-<yummy:PancakeView BackgroundGradientStartPoint="0,0" BackgroundGradientStartPoint="1,0">
+<yummy:PancakeView BackgroundGradientStartPoint="0,0" BackgroundGradientEndPoint="1,0">
    <yummy:PancakeView.BackgroundGradientStops>
       <yummy:GradientStopCollection>
          <yummy:GradientStop Color="#FF0000" Offset="0" />
