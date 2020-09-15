@@ -24,6 +24,9 @@ Alternatively, you can use the markup extension syntax for the `Border` property
 </yummy:PancakeView>
 ```
 
+## Using dash pattern
+The dash pattern always takes a multiple of two arguments. The first one is for the dash length and the second one for the dash gap. Setting only one value results in the dash length and the dash gap to have the same value. Setting e.g. 4 values like `10,2,5,20` results in an uneven pattern of dashes with irregular spacing in between.
+
 ## Property reference
 
 | Property | What it does | Default |
